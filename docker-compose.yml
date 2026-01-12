@@ -1,0 +1,14 @@
+  version: "3.9"
+
+  services:
+    app:
+      build: .
+      container_name: my-node-app
+      ports:
+        - "5173:5173"   # change if your app uses another port
+      environment:
+        - NODE_ENV=production
+      volumes:
+        - .:/usr/src/app   # optional: live reload for development
+        - /usr/src/app/node_modules
+      command: npm start
