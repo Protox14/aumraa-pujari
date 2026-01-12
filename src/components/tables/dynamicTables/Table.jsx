@@ -201,7 +201,7 @@ const Table = ({
 
                     if (col.accessor === "action") {
                       const hideDelete =
-                        row.status === "blocked" || row.status === "archived";
+                        row.status === "UNAVAILABLE" || row.status === "archived";
 
                       return (
                         <TableCell key={col.accessor} className="px-4 py-3">
@@ -222,7 +222,7 @@ const Table = ({
                               <LuPencil className="w-4 h-4" />
                             </button>
 
-                            {/* DELETE – sirf tab dikhana jab blocked/archived na ho */}
+                            {/* DELETE – sirf tab dikhana jab UNAVAILABLE/archived na ho */}
                             {!hideDelete && (
                               <button
                                 className="text-red-600 hover:text-red-800 bg-red-100 p-1 rounded-md"

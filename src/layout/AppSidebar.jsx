@@ -3,16 +3,18 @@ import { Link, useLocation } from "react-router-dom";
 import {
   ChevronDownIcon,
   GridIcon,
-  HorizontaLDots
+  HorizontaLDots,
+  CalenderIcon
 } from "../icons";
 import { useSidebar } from "../context/SidebarContext";
 import { decodeJWT, getToken } from "../config/webStorage.js";
 
 
 // ======================= ALL NAV ITEMS =======================
-  const allNavItems = [
-    { icon: <GridIcon />, name: "Dashboard", path: "/dashboard", module: "Dashboard" },
-  ];
+const allNavItems = [
+  { icon: <GridIcon />, name: "Dashboard", path: "/dashboard", module: "Dashboard" },
+  { icon: <CalenderIcon />, name: "Booking", path: "/booking", module: "Booking" },
+];
 
 const AppSidebar = () => {
   const { isExpanded, isMobileOpen, isHovered, setIsHovered } = useSidebar();

@@ -15,6 +15,7 @@ import AccessDenied from "./pages/OtherPage/AccessDenied.jsx";
 
 // Dashboard
 import Home from "./pages/Dashboard/Home";
+import BookingPage from "./pages/Booking/BookingPage";
 import UpdatePassword from "./pages/updatePassword.jsx";
 
 export default function App() {
@@ -42,6 +43,12 @@ export default function App() {
             <Route
               path="/dashboard"
               element={<Home />}
+            />
+
+            {/* BOOKING */}
+            <Route
+              path="/booking"
+              element={<BookingPage />}
             />
 
             {/* SECURITY */}
